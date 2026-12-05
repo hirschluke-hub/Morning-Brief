@@ -23,7 +23,7 @@
       width: 100%;
       height: 60vh;
       min-height: 360px;
-      background: #1a1a1a url('https://picsum.photos/seed/338/1400/800') center/cover no-repeat;
+      background: #1a1a1a url('https://picsum.photos/seed/339/1400/800') center/cover no-repeat;
     }
 
     .hero-overlay {
@@ -406,43 +406,28 @@
         <div class="greeting">Good morning, Luke.</div>
       </div>
       <div class="hero-bottom">
-        <div class="hero-day">FRIDAY</div>
-        <div class="hero-date">December 4, 2026</div>
-        <div class="hero-quote">"It's not about how bad you want it. It's about how hard you're willing to work for it."</div>
+        <div class="hero-day">SATURDAY</div>
+        <div class="hero-date">December 5, 2026</div>
+        <div class="hero-quote">"Don't stop when you're tired. Stop when you're done."</div>
         <div class="hero-author">— Anonymous</div>
       </div>
     </div>
   </div>
 
   <div class="weather-strip">
-    <div class="temp-bar" style="background:#FFCC80;"></div>
-    <div class="weather-temp-big">65°</div>
+    <div class="temp-bar" style="background:#FFA040;"></div>
+    <div class="weather-temp-big">67°</div>
     <div class="weather-right">
-      <div class="weather-condition">Heavy rain</div>
+      <div class="weather-condition">Overcast</div>
       <div class="weather-location">San Diego, CA — Today's High</div>
     </div>
-    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#7aafc9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 16H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><line x1="8" y1="19" x2="8" y2="21"/><line x1="12" y1="19" x2="12" y2="21"/><line x1="16" y1="19" x2="16" y2="21"/></svg></div>
+    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg></div>
   </div>
 
   <div class="content">
     <div>
       <div class="label">Today's Schedule</div>
-      
-          <div class="event" style="border-left-color:#80cbc4;min-height:120px;">
-            <div class="event-time">7:15am — 11:15am</div>
-            <div class="event-name">Golf </div>
-            <div class="event-category" style="color:#80cbc4">Personal</div>
-          </div>
-          <div class="event" style="border-left-color:#b39ddb;min-height:120px;">
-            <div class="event-time">8:30am — 12:30pm</div>
-            <div class="event-name">Interwest Capital Internship</div>
-            <div class="event-category" style="color:#b39ddb">Work</div>
-          </div>
-          <div class="event" style="border-left-color:#80cbc4;min-height:52px;">
-            <div class="event-time">10am — 10:30am</div>
-            <div class="event-name">AI Catch Up - Luke H & Alex</div>
-            <div class="event-category" style="color:#80cbc4">Personal</div>
-          </div>
+      <div class="empty">Free day — make it yours.</div>
     </div>
     <div>
       <div class="label">To-Do</div>
@@ -454,22 +439,77 @@
     <div class="russian-inner">
       <div class="label">Russian Word of the Day</div>
       
-      <div class="russian-word">Занятый</div>
-      <div class="russian-translit">ZAH-NEET</div>
-      <div class="russian-english">Busy</div>
-      <audio id="russian-audio" src="Russian Words/Recording (58).mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
+      <div class="russian-word">Извините</div>
+      <div class="russian-translit">EEZ VEE NEE TEE</div>
+      <div class="russian-english">Sorry</div>
+      <audio id="russian-audio" src="Russian Words/Sorry.mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
       <div class="russian-expand" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.russian-plus').textContent=open?'+':'−';">
         <span class="russian-expand-label">Explanation</span>
         <span class="russian-plus">+</span>
       </div>
-      <div class="russian-explanation">Also means 'occupied' — for bathroom stalls, seats, or people</div>
+      <div class="russian-explanation">Works for both 'sorry' and 'excuse me' — essential daily phrase</div>
     </div>
   </div>
 
   <div class="news-section">
     <div class="news-inner">
       <div class="label">Top Stories</div>
-      <div class="empty">No stories cleared the bar today.</div>
+      
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">U.S. Multifamily Rent Growth Returns, Expected To Continue In 2027</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">After a cooling period, multifamily rent growth is accelerating nationally and analysts project momentum will continue through 2027. This reversal signals strengthening fundamentals in the sector and improving cap rate dynamics for institutional investors. San Diego, as a supply-constrained coastal market, should outperform this trend.</p>
+        <p class="news-why-text">Why it matters: Direct exposure to multifamily valuation and acquisition thesis—rent growth directly impacts NOI, cap rates, and deal returns you'll underwrite.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow Multifamily</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b11cf9e60e3d" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">Trump Signs Sweeping Permitting Overhaul, Reshaping How America Builds (BAAJA Bill)</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">President Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA), establishing enforceable deadlines for federal permitting reviews and streamlining NEPA compliance. The bill accelerates power infrastructure and data center build-out while shortening timelines for housing, transit, and manufacturing projects across the board. Data centers now bear greater infrastructure cost-sharing obligations.</p>
+        <p class="news-why-text">Why it matters: This is a macro catalyst reshaping development economics and timelines across all CRE asset classes—critical for your acquisition and development models going forward.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow National</strong> email. <a class="news-article-link" href="https://links.bisnow.com/u/click?_t=248ca2dac00d45a3a657609c1a03b8d6&_m=5a8237f278cd4cb7b95fa8b101e50a62" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">Private Credit's Test In 2027: Whether To Keep Buying Riskier CRE Debt</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">Private credit funds face a critical inflection point in 2027 as they decide whether to continue deploying into distressed and riskier CRE debt tranches. Rising default rates and asset quality deterioration are forcing lenders to reassess risk appetite and pricing discipline. The shift will impact capital availability, leverage multiples, and deal spreads across all property types.</p>
+        <p class="news-why-text">Why it matters: Understanding private credit's risk posture directly affects your acquisition financing options, capital stack structures, and cost of capital for deals you're evaluating.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow National</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b11ecbb5d7f2" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">Helio Lands $85M Refinance For Palms Mixed-Use Development</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">Helio Capital secured an $85M refinance for a mixed-use property in Palms, suggesting lenders remain active in well-located urban infill projects with strong fundamentals. The deal indicates refinance market appetite for stabilized mixed-use assets in coastal California markets despite broader lending headwinds.</p>
+        <p class="news-why-text">Why it matters: Real-time data point on refi pricing, loan terms, and lender appetite for California mixed-use—directly comparable to San Diego opportunities you may evaluate.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b122b781057a" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">U.S. Lost 6,000 Jobs in November, Unexpected Downturn Amid Labor Market Weakness</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">The U.S. economy unexpectedly shed 6,000 jobs in November (first loss since July), while unemployment ticked down to 4.0%. Job losses were broad-based, with leisure/hospitality down 31,000 and healthcare growth falling well below average. This signals potential economic deceleration heading into 2027.</p>
+        <p class="news-why-text">Why it matters: Labor market weakness directly impacts multifamily demand, office absorption, construction employment costs, and overall tenant quality—critical variables for your asset modeling and market demand assumptions.</p>
+        <div class="news-source-note">Find it in your <strong>Morning Brew</strong> email. <a class="news-article-link" href="http://www.morningbrew.com" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
     </div>
   </div>
 
