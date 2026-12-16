@@ -23,7 +23,7 @@
       width: 100%;
       height: 60vh;
       min-height: 360px;
-      background: #1a1a1a url('https://picsum.photos/seed/349/1400/800') center/cover no-repeat;
+      background: #1a1a1a url('https://picsum.photos/seed/350/1400/800') center/cover no-repeat;
     }
 
     .hero-overlay {
@@ -406,10 +406,10 @@
         <div class="greeting">Good morning, Luke.</div>
       </div>
       <div class="hero-bottom">
-        <div class="hero-day">TUESDAY</div>
-        <div class="hero-date">December 15, 2026</div>
-        <div class="hero-quote">"I've missed more than 9,000 shots in my career. I've lost almost 300 games. I've failed over and over again. That is why I succeed."</div>
-        <div class="hero-author">— Michael Jordan</div>
+        <div class="hero-day">WEDNESDAY</div>
+        <div class="hero-date">December 16, 2026</div>
+        <div class="hero-quote">"The moment you give up is the moment you let someone else win."</div>
+        <div class="hero-author">— Kobe Bryant</div>
       </div>
     </div>
   </div>
@@ -418,10 +418,10 @@
     <div class="temp-bar" style="background:#FF7A00;"></div>
     <div class="weather-temp-big">73°</div>
     <div class="weather-right">
-      <div class="weather-condition">Partly cloudy</div>
+      <div class="weather-condition">Foggy</div>
       <div class="weather-location">San Diego, CA — Today's High</div>
     </div>
-    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="9" r="3" stroke="#d4a843"/><line x1="10" y1="3" x2="10" y2="5" stroke="#d4a843"/><line x1="16" y1="9" x2="14" y2="9" stroke="#d4a843"/><line x1="4" y1="9" x2="6" y2="9" stroke="#d4a843"/><line x1="14.24" y1="4.76" x2="12.83" y2="6.17" stroke="#d4a843"/><line x1="5.76" y1="4.76" x2="7.17" y2="6.17" stroke="#d4a843"/><path d="M16 19H9a5 5 0 1 1 4.78-6.47A3.5 3.5 0 1 1 16 19z" stroke="#888"/></svg></div>
+    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#777" stroke-width="1.4" stroke-linecap="round"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="5" y1="16" x2="19" y2="16"/></svg></div>
   </div>
 
   <div class="content">
@@ -449,22 +449,66 @@
     <div class="russian-inner">
       <div class="label">Russian Word of the Day</div>
       
-      <div class="russian-word">Сколько стоит?</div>
-      <div class="russian-translit">SKO-LKUH STOIT</div>
-      <div class="russian-english">How much does it cost</div>
-      <audio id="russian-audio" src="Russian Words/Recording (10).mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
+      <div class="russian-word">Как вас зовут?</div>
+      <div class="russian-translit">KAK VAS ZEVOOT</div>
+      <div class="russian-english">What is your name?</div>
+      <audio id="russian-audio" src="Russian Words/what's ur name dawggg.mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
       <div class="russian-expand" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.russian-plus').textContent=open?'+':'−';">
         <span class="russian-expand-label">Explanation</span>
         <span class="russian-plus">+</span>
       </div>
-      <div class="russian-explanation">Essential for markets and shops — pair with pointing at the item</div>
+      <div class="russian-explanation">Literally 'how are you called?' — formal version, use with strangers</div>
     </div>
   </div>
 
   <div class="news-section">
     <div class="news-inner">
       <div class="label">Top Stories</div>
-      <div class="empty">No stories cleared the bar today.</div>
+      
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">San Diego Extends Data Center Moratorium</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">San Diego has extended its moratorium on new data center development, continuing regulatory restrictions on a high-growth sector. This policy decision directly impacts the region's ability to capitalize on AI infrastructure demand and constrains institutional investment opportunities in one of the fastest-growing asset classes.</p>
+        <p class="news-why-text">Why it matters: As a San Diego-focused investor studying development and acquisitions, you need to understand local zoning constraints that affect data center deployment—a critical long-term trend in CRE.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal Morning Brief</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b208e52e5c07" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">CMBS Bondholders Suffer 100% Loss at 2.4M SF Mall</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">A major retail property securitized via CMBS has resulted in total loss for bondholders, highlighting continued distress in the retail/mall sector. This signals ongoing challenges in CMBS recoveries and underscores the risk concentration in legacy retail portfolios backing securitized debt.</p>
+        <p class="news-why-text">Why it matters: Understanding CMBS default patterns and bondholder recovery rates is essential for capital markets analysis and identifies potential acquisition opportunities in distressed assets.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal Morning Brief</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b206d9b4106f" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">Century City Keeps Winning Even As LA Legal Leasing Cools</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">Century City's office market is outperforming broader LA legal leasing slowdown, demonstrating resilience and tenant demand concentration in premium locations. This signals flight-to-quality dynamics in office markets and potential cap rate arbitrage between trophy versus secondary assets.</p>
+        <p class="news-why-text">Why it matters: Understanding market bifurcation and which submarkets attract institutional capital helps inform acquisition targeting and development feasibility in competitive SoCal markets.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal Morning Brief</strong> email. <a class="news-article-link" href="https://a-prod.bisnow.io/s/6b208e52e5c07" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">US–Dutch Rift Over Chipmaking Tech at G20</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">The MATCH Act would restrict allied nations' exports of advanced chipmaking equipment to China, threatening major suppliers like ASML. This regulatory escalation impacts semiconductor manufacturing facilities, data center infrastructure demand, and institutional investor sentiment on tech-dependent real estate.</p>
+        <p class="news-why-text">Why it matters: Geopolitical chip restrictions influence AI infrastructure investment, data center site selection, and long-term capital flows into semiconductor-adjacent CRE assets—critical for understanding future demand drivers.</p>
+        <div class="news-source-note">Find it in your <strong>Morning Brew</strong> email. <a class="news-article-link" href="http://www.morningbrew.com" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
     </div>
   </div>
 
