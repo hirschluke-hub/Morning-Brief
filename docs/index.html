@@ -23,7 +23,7 @@
       width: 100%;
       height: 60vh;
       min-height: 360px;
-      background: #1a1a1a url('https://picsum.photos/seed/354/1400/800') center/cover no-repeat;
+      background: #1a1a1a url('https://picsum.photos/seed/355/1400/800') center/cover no-repeat;
     }
 
     .hero-overlay {
@@ -406,28 +406,38 @@
         <div class="greeting">Good morning, Luke.</div>
       </div>
       <div class="hero-bottom">
-        <div class="hero-day">SUNDAY</div>
-        <div class="hero-date">December 20, 2026</div>
-        <div class="hero-quote">"Hard work beats talent when talent doesn't work hard."</div>
-        <div class="hero-author">— Tim Notke</div>
+        <div class="hero-day">MONDAY</div>
+        <div class="hero-date">December 21, 2026</div>
+        <div class="hero-quote">"Champions keep playing until they get it right."</div>
+        <div class="hero-author">— Billie Jean King</div>
       </div>
     </div>
   </div>
 
   <div class="weather-strip">
-    <div class="temp-bar" style="background:#444;"></div>
-    <div class="weather-temp-big"></div>
+    <div class="temp-bar" style="background:#FFCC80;"></div>
+    <div class="weather-temp-big">63°</div>
     <div class="weather-right">
-      <div class="weather-condition"></div>
+      <div class="weather-condition">Heavy rain</div>
       <div class="weather-location">San Diego, CA — Today's High</div>
     </div>
-    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#d4a843" stroke-width="1.4" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/><line x1="19.07" y1="4.93" x2="17.66" y2="6.34"/><line x1="6.34" y1="17.66" x2="4.93" y2="19.07"/></svg></div>
+    <div class="weather-icon"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#7aafc9" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 16H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><line x1="8" y1="19" x2="8" y2="21"/><line x1="12" y1="19" x2="12" y2="21"/><line x1="16" y1="19" x2="16" y2="21"/></svg></div>
   </div>
 
   <div class="content">
     <div>
       <div class="label">Today's Schedule</div>
-      <div class="empty">Free day — make it yours.</div>
+      
+          <div class="event" style="border-left-color:#b39ddb;min-height:120px;">
+            <div class="event-time">8:30am — 12:30pm</div>
+            <div class="event-name">Interwest Capital Internship</div>
+            <div class="event-category" style="color:#b39ddb">Work</div>
+          </div>
+          <div class="event" style="border-left-color:#80cbc4;min-height:52px;">
+            <div class="event-time">11am — 11:30am</div>
+            <div class="event-name">AI Talk - Luke/Luke</div>
+            <div class="event-category" style="color:#80cbc4">Personal</div>
+          </div>
     </div>
     <div>
       <div class="label">To-Do</div>
@@ -439,22 +449,55 @@
     <div class="russian-inner">
       <div class="label">Russian Word of the Day</div>
       
-      <div class="russian-word">Поздно</div>
-      <div class="russian-translit">POYZNAH</div>
-      <div class="russian-english">Late</div>
-      <audio id="russian-audio" src="Russian Words/Recording (42).mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
+      <div class="russian-word">Помогите!</div>
+      <div class="russian-translit">PAH-MAH-GEE-TEE</div>
+      <div class="russian-english">Help</div>
+      <audio id="russian-audio" src="Russian Words/Help.mp3" preload="auto"></audio><button class="russian-pronounce" onclick="document.getElementById('russian-audio').play()">&#9654; Pronounce</button>
       <div class="russian-expand" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.russian-plus').textContent=open?'+':'−';">
         <span class="russian-expand-label">Explanation</span>
         <span class="russian-plus">+</span>
       </div>
-      <div class="russian-explanation">Уже поздно = it's already late — common phrase at end of evenings</div>
+      <div class="russian-explanation">Shout this in an emergency — the exclamation makes it urgent</div>
     </div>
   </div>
 
   <div class="news-section">
     <div class="news-inner">
       <div class="label">Top Stories</div>
-      <div class="empty">No stories cleared the bar today.</div>
+      
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">San Diego Adds 887 Metered Parking Spaces in 2026, Generating $594K in New Revenue</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">San Diego converted 887 previously free parking spaces to metered in Mid-City and San Ysidro in 2026, generating $594K in new municipal revenue while the city simultaneously removed Balboa Park's paid parking system. The highest-earning meter in the city collected over $618K at Balboa Park's Organ Pavilion, while Little Italy's Kettner Boulevard topped non-park revenue at $124K, signaling dense commercial/retail clusters as prime monetization zones.</p>
+        <p class="news-why-text">Why it matters: Parking monetization reflects San Diego's fiscal pressures and development priorities—understanding these revenue strategies and zoning patterns is critical for evaluating neighborhood commercial viability and tenant demand in Mid-City/downtown submarkets.</p>
+        <div class="news-source-note">Find it in your <strong>Axios San Diego</strong> email. <a class="news-article-link" href="https://www.axios.com/local/san-diego" target="_blank" rel="noopener">Try article →</a></div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">Brookfield's $1B REIT Writes Down Property Values as Rate Hikes Bite</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">A major Brookfield-managed $1B REIT is marking down portfolio assets in response to persistent high interest rates, signaling broader distress across institutionally-held properties. This writedown reflects the market's struggle with elevated cap rates and refinancing risk, particularly acute for large portfolios exposed to rate-sensitive asset classes.</p>
+        <p class="news-why-text">Why it matters: REIT writedowns are early signals of cap rate expansion and distressed asset opportunities—watch for cascading valuations in multifamily and office segments as leverage cycles unwind, especially relevant for acquisition and capital markets timing.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal</strong> email.</div>
+      </div>
+    </div>
+    <div class="news-item">
+      <div class="news-toggle" onclick="var b=this.nextElementSibling;var open=b.style.display==='block';b.style.display=open?'none':'block';this.querySelector('.news-plus').textContent=open?'+':'−';">
+        <span class="news-title">IDI Logistics Sells Industrial Facility in Inland Empire for $30M</span>
+        <span class="news-plus">+</span>
+      </div>
+      <div class="news-body">
+        <p class="news-summary-text">IDI Logistics disposed of an industrial property in the Inland Empire at a $30M valuation, reflecting ongoing capital recycling in the region's core industrial market. The IE continues to attract institutional investors despite broader market uncertainty, driven by e-commerce logistics demand and Southern California's warehouse constraints.</p>
+        <p class="news-why-text">Why it matters: Industrial disposition activity and pricing signals are key indicators of market sentiment and cap rate trends in one of the nation's most dynamic logistics hubs—useful benchmarking for understanding investor exit strategies and regional market depth.</p>
+        <div class="news-source-note">Find it in your <strong>Bisnow SoCal</strong> email.</div>
+      </div>
+    </div>
     </div>
   </div>
 
